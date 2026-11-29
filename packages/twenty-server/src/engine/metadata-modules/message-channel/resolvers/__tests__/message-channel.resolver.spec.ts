@@ -46,6 +46,7 @@ describe('MessageChannelResolver connectedAccount', () => {
       {} as never,
       {} as never,
       {} as never,
+      {} as never,
     );
 
     return {
@@ -227,6 +228,7 @@ describe('MessageChannelResolver canStartConversation', () => {
       {} as never,
       {} as never,
       { findStartableMessageChannelIds } as never,
+      {} as never,
     );
 
     return { resolver, findStartableMessageChannelIds };
